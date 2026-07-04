@@ -43,13 +43,3 @@
 ### 📫 Links
 
 [![Blog](https://img.shields.io/badge/Blog-volodyadev.ru-8B5CF6?style=flat-square&logo=astro&logoColor=white)](https://volodyadev.ru)
-
----
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=volodyagg9&show_icons=true&hide_border=true&theme=tokyonight&count_private=true)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=volodyagg9&layout=compact&hide_border=true&theme=tokyonight&langs_count=8)
-
-</div>
